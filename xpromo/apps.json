@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026.11.13.2",
+  "version": "2026.11.16.1",
   "developer": "HuanHuynh",
   "apps": [
     {
@@ -303,7 +303,7 @@
     },
     {
       "id": "com.huanhuynh.cotuong",
-      "name": "Cờ Tướng Có Thầy – Offline",
+      "name": "Cờ Tướng Có Thầy",
       "tagline": "Chơi cờ tướng với máy, thầy chấm và giải thích từng nước",
       "emoji": "♟️",
       "icon": "https://thanhhuan1990.github.io/xpromo/icons/com.huanhuynh.cotuong.png",
@@ -316,7 +316,7 @@
       "enabled": true,
       "i18n": {
         "en": {
-          "name": "Xiangqi Coach",
+          "name": "Cờ Tướng Có Thầy",
           "tagline": "Play Chinese chess offline – every move graded and explained"
         },
         "zh": {
@@ -380,10 +380,10 @@
         "fun"
       ],
       "priority": 75,
-      "enabled": false,
+      "enabled": true,
       "i18n": {
         "en": {
-          "name": "Chess Coach",
+          "name": "Cờ Vua Có Thầy",
           "tagline": "Play chess vs the computer – every move graded and explained"
         },
         "zh": {
@@ -407,16 +407,16 @@
       "name": "Cờ Tỷ Phú",
       "tagline": "Lắc xí ngầu, mua đất, xây khách sạn – đấu 3 máy, chơi offline",
       "emoji": "🎲",
-      "icon": "https://thanhhuan1990.github.io/xpromo/icons/com.huanhuynh.cotyphu.png",
+      "icon": "https://thanhhuan1990.github.io/xpromo/icons/com.huanhuynh.cotyphu.png?v=2",
       "groups": [
         "games",
         "fun"
       ],
       "priority": 75,
-      "enabled": false,
+      "enabled": true,
       "i18n": {
         "en": {
-          "name": "Tycoon Dice",
+          "name": "Cờ Tỷ Phú",
           "tagline": "Roll, buy cities, build hotels – beat 3 bots offline"
         },
         "zh": {
