@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vòng Quay May Mắn – Wheel of Anything</title>
+<meta name="description" content="Mở vòng quay được chia sẻ trong app Vòng Quay May Mắn.">
+<meta property="og:title" content="🎡 Vòng Quay May Mắn">
+<meta property="og:description" content="Bạn được chia sẻ một vòng quay. Chạm để mở trong app.">
+<meta property="og:image" content="https://thanhhuan1990.github.io/xpromo/icons/com.huanhuynh.spin_the_wheel.png?v=2">
+<style>
+  :root { color-scheme: light; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         background: linear-gradient(135deg, #26BBC3, #7953BB); color: #1F2933; }
+  .card { background: #fff; border-radius: 24px; padding: 32px 24px; width: min(360px, 88vw); text-align: center;
+          box-shadow: 0 12px 40px rgba(0,0,0,.25); }
+  img { width: 88px; height: 88px; border-radius: 22px; }
+  h1 { font-size: 22px; margin: 16px 0 6px; }
+  p { color: #6B7280; margin: 0 0 18px; line-height: 1.45; }
+  .code { font-size: 32px; font-weight: 800; letter-spacing: 6px; background: #F3F5F7; border-radius: 14px;
+          padding: 12px 0; margin: 0 0 20px; }
+  a.btn { display: block; text-decoration: none; font-weight: 700; border-radius: 999px; padding: 14px 0; margin-top: 10px; }
+  .primary { background: #26BBC3; color: #fff; }
+  .secondary { border: 1px solid #D1D5DB; color: #4B5563; }
+  small { display: block; color: #9CA3AF; margin-top: 16px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <img src="https://thanhhuan1990.github.io/xpromo/icons/com.huanhuynh.spin_the_wheel.png?v=2" alt="">
+  <h1 id="title">Vòng Quay May Mắn</h1>
+  <p id="lead">Bạn được chia sẻ một vòng quay. Mở trong app để quay ngay.</p>
+  <div class="code" id="code">——</div>
+  <a class="btn primary" id="open" href="#">Mở trong app</a>
+  <a class="btn secondary" id="store" href="#">Tải app trên Google Play</a>
+  <small id="hint">Đã có app? Bấm + → Nhập mã vòng quay và nhập mã ở trên.</small>
+</div>
+<script>
+  (function () {
+    var pkg = 'com.huanhuynh.spin_the_wheel';
+    var raw = new URLSearchParams(location.search).get('c') || '';
+    var code = raw.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
+    var store = 'https://play.google.com/store/apps/details?id=' + pkg +
+      '&referrer=' + encodeURIComponent('utm_source=share&utm_medium=wheel_link&utm_campaign=' + code);
+    var app = 'spinwheel://open?c=' + code;
+    var intent = 'intent://open?c=' + code + '#Intent;scheme=spinwheel;package=' + pkg +
+      ';S.browser_fallback_url=' + encodeURIComponent(store) + ';end';
+
+    var en = !/^vi\b/i.test(navigator.language || '');
+    if (en) {
+      document.documentElement.lang = 'en';
+      document.getElementById('title').textContent = 'Wheel of Anything';
+      document.getElementById('lead').textContent = 'Someone shared a wheel with you. Open it in the app to spin.';
+      document.getElementById('open').textContent = 'Open in the app';
+      document.getElementById('store').textContent = 'Get it on Google Play';
+      document.getElementById('hint').textContent = 'Already have the app? Tap + → Enter a wheel code and type the code above.';
+    }
+
+    document.getElementById('code').textContent = code || '——';
+    document.getElementById('store').href = store;
+    var isAndroid = /android/i.test(navigator.userAgent);
+    var open = document.getElementById('open');
+    if (!code) { open.style.display = 'none'; return; }
+    open.href = isAndroid ? intent : app;
+    // Try once automatically on Android; Chrome falls back to Google Play when the app is not installed.
+    if (isAndroid) { setTimeout(function () { location.href = intent; }, 300); }
+  })();
+</script>
+</body>
+</html>

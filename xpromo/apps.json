@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026.11.26.1",
+  "version": "2026.11.26.2",
   "developer": "HuanHuynh",
   "apps": [
     {
@@ -187,8 +187,8 @@
     },
     {
       "id": "com.huanhuynh.spin_the_wheel",
-      "name": "Wheel of Anything",
-      "tagline": "Vòng quay may mắn – để vòng quay quyết định giúp bạn",
+      "name": "Vòng Quay May Mắn",
+      "tagline": "Quay một vòng – để vòng quay chọn giúp bạn",
       "emoji": "🎡",
       "icon": "https://thanhhuan1990.github.io/xpromo/icons/com.huanhuynh.spin_the_wheel.png?v=2",
       "groups": [
@@ -206,11 +206,21 @@
           "tagline": "转一转，让转盘帮你做决定"
         },
         "ja": {
-          "name": "Wheel of Anything",
+          "name": "なんでもルーレット",
           "tagline": "ルーレットを回して、決めてもらおう"
+        },
+        "fr": {
+          "name": "La Roue de Tout",
+          "tagline": "Faites tourner la roue et laissez-la décider"
         }
       },
-      "languages": []
+      "languages": [
+        "vi",
+        "en",
+        "fr",
+        "zh",
+        "ja"
+      ]
     },
     {
       "id": "com.huanhuynh.cyclecare",
