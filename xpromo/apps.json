@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026.11.26.2",
+  "version": "2026.11.27.1",
   "developer": "HuanHuynh",
   "apps": [
     {
@@ -530,6 +530,34 @@
         "ja": {
           "name": "キューブ解法 3x3",
           "tagline": "カメラで3x3キューブを読み取り、3Dで一手ずつ解く"
+        }
+      },
+      "languages": [
+        "vi",
+        "en",
+        "zh"
+      ]
+    },
+    {
+      "id": "com.huanhuynh.lanternqueens",
+      "name": "Đèn Lồng – Lantern Queens",
+      "tagline": "Câu đố logic thắp đèn lồng: mỗi hàng, cột, vùng màu 1 đèn",
+      "emoji": "🏮",
+      "icon": "https://thanhhuan1990.github.io/xpromo/icons/com.huanhuynh.lanternqueens.png",
+      "groups": [
+        "games",
+        "fun"
+      ],
+      "priority": 80,
+      "enabled": true,
+      "i18n": {
+        "en": {
+          "name": "Lantern Queens – Logic Puzzle",
+          "tagline": "One lantern per row, column and color region – hints explain every step"
+        },
+        "zh": {
+          "name": "灯笼皇后",
+          "tagline": "点亮灯笼的逻辑谜题：每行、每列、每个色区恰好一盏灯"
         }
       },
       "languages": [
