@@ -44,6 +44,9 @@
     var store = 'https://play.google.com/store/apps/details?id=' + pkg +
       '&referrer=' + encodeURIComponent('utm_source=share&utm_medium=wheel_link&utm_campaign=' + code);
     var app = 'spinwheel://open?c=' + code;
+    var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    if (isIOS) store = 'https://apps.apple.com/app/id1602011716?ct=share_' + code;
     var intent = 'intent://open?c=' + code + '#Intent;scheme=spinwheel;package=' + pkg +
       ';S.browser_fallback_url=' + encodeURIComponent(store) + ';end';
 
@@ -53,10 +56,11 @@
       document.getElementById('title').textContent = 'Wheel of Anything';
       document.getElementById('lead').textContent = 'Someone shared a wheel with you. Open it in the app to spin.';
       document.getElementById('open').textContent = 'Open in the app';
-      document.getElementById('store').textContent = 'Get it on Google Play';
+      document.getElementById('store').textContent = isIOS ? 'Get it on the App Store' : 'Get it on Google Play';
       document.getElementById('hint').textContent = 'Already have the app? Tap + → Enter a wheel code and type the code above.';
     }
 
+    if (isIOS && !en) document.getElementById('store').textContent = 'Tải app trên App Store';
     document.getElementById('code').textContent = code || '——';
     document.getElementById('store').href = store;
     var isAndroid = /android/i.test(navigator.userAgent);
