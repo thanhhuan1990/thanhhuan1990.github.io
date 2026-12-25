@@ -830,7 +830,7 @@
     },
     {
       "id": "com.huanhuynh.tudienhan",
-      "name": "Từ Điển Hàn Việt",
+      "name": "Học Tiếng Hàn",
       "tagline": "Tra từ Hàn offline, học Hangul, từ vựng TOPIK & EPS mỗi ngày",
       "emoji": "🇰🇷",
       "icon": "https://thanhhuan1990.github.io/xpromo/icons/com.huanhuynh.tudienhan.png",
@@ -842,15 +842,15 @@
       "enabled": false,
       "i18n": {
         "en": {
-          "name": "Korean–Vietnamese Dictionary",
+          "name": "Learn Korean",
           "tagline": "Offline Korean dictionary, Hangul, daily TOPIK & EPS words"
         },
         "zh": {
-          "name": "韩越词典",
+          "name": "学韩语",
           "tagline": "离线韩语词典，学韩文字母，每天TOPIK词汇"
         },
         "ja": {
-          "name": "韓越辞典",
+          "name": "韓国語を学ぶ",
           "tagline": "オフライン韓国語辞書、ハングル、毎日TOPIK単語"
         }
       },
