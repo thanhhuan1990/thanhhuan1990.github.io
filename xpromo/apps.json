@@ -829,11 +829,48 @@
       }
     },
     {
+      "id": "com.huanhuynh.tudienhan",
+      "name": "Từ Điển Hàn Việt",
+      "tagline": "Tra từ Hàn offline, học Hangul, từ vựng TOPIK & EPS mỗi ngày",
+      "emoji": "🇰🇷",
+      "icon": "https://thanhhuan1990.github.io/xpromo/icons/com.huanhuynh.tudienhan.png",
+      "groups": [
+        "education",
+        "daily"
+      ],
+      "priority": 74,
+      "enabled": false,
+      "i18n": {
+        "en": {
+          "name": "Korean–Vietnamese Dictionary",
+          "tagline": "Offline Korean dictionary, Hangul, daily TOPIK & EPS words"
+        },
+        "zh": {
+          "name": "韩越词典",
+          "tagline": "离线韩语词典，学韩文字母，每天TOPIK词汇"
+        },
+        "ja": {
+          "name": "韓越辞典",
+          "tagline": "オフライン韓国語辞書、ハングル、毎日TOPIK単語"
+        }
+      },
+      "languages": [
+        "vi"
+      ],
+      "ios": {
+        "bundleId": "com.huanhuynh.tudienhan",
+        "appStoreId": "6851954586"
+      },
+      "android": {
+        "enabled": false
+      }
+    },
+    {
       "id": "com.huanhuynh.truyencotich",
       "name": "Truyện Cổ Tích: Bé Nghe Kể",
       "tagline": "Giọng Mẹ, Bố, Bà kể truyện mỗi tối, tranh động từng trang",
       "emoji": "📖",
-      "icon": "https://thanhhuan1990.github.io/xpromo/icons/com.huanhuynh.truyencotich.png?v=2",
+      "icon": "https://thanhhuan1990.github.io/xpromo/icons/com.huanhuynh.truyencotich.png?v=3",
       "groups": [
         "education",
         "fun",
